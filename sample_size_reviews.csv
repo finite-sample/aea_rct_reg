@@ -1,0 +1,31 @@
+RCT_ID,planned,observations,unit,reason
+AEARCTR-0000150,3 100 students,3100,students,Space separates thousands
+AEARCTR-0000376,24 500 students,24500,students,Space separates thousands
+AEARCTR-0000610,"Approx 1074*50=53,700",53700,,Approximate total given after the equals sign
+AEARCTR-0000850,21x50,1050,,Product of 21 and 50
+AEARCTR-0002456,14 000 students,14000,students,Space separates thousands
+AEARCTR-0002931,"2*1110=2,220 + 1*432=432",2652,,Sum of the two stated subtotals
+AEARCTR-0003640,300 m-turk workers,300,m-turk workers,The treatment arms field also says 300 m-turk workers
+AEARCTR-0004387,30 per cluster=2400,2400,,80 clusters of 30
+AEARCTR-0004396,10 520 respondents,10520,respondents,Space separates thousands
+AEARCTR-0004619,Approximately 5 000,5000,,Space separates thousands in the approximate total
+AEARCTR-0005028,28 000,28000,,Space separates thousands
+AEARCTR-0005238,"5, 000 children.",5000,children,Space after the thousands separator
+AEARCTR-0005541,200*18=3600,3600,,Total observations given after the equals sign
+AEARCTR-0007130,44 000 individuals,44000,individuals,Space separates thousands in the planned observations field
+AEARCTR-0007904,2'000 respondents.,2000,respondents,Apostrophe separates thousands
+AEARCTR-0008179,20 000 job seekers,20000,job seekers,Space separates thousands
+AEARCTR-0008998,100 000 jobseekers,100000,jobseekers,Space separates thousands
+AEARCTR-0009088,50*4=200 participants,200,participants,Total given after the equals sign
+AEARCTR-0009134,125*6=750 respondents,750,respondents,Total given after the equals sign
+AEARCTR-0009981,130 000 businesses,130000,businesses,Space separates thousands
+AEARCTR-0010133,136 025  self-employed person,136025,self-employed person,Space separates thousands
+AEARCTR-0010140,25 600 individuals,25600,individuals,Space separates thousands
+AEARCTR-0010331,6 000 individuals (expected).,6000,individuals,Space separates thousands in the expected total
+AEARCTR-0010404,100*4=400 respondents,400,respondents,Total given after the equals sign
+AEARCTR-0010455,6'000 survey participants.,6000,survey participants,Apostrophe separates thousands
+AEARCTR-0011157,60 000 job seekers,60000,job seekers,Space separates thousands
+AEARCTR-0011587,200*2=400 respondents,400,respondents,Total given after the equals sign
+AEARCTR-0012009,32x32 interactions between employees,1024,interactions between employees,Product agrees with 128 and 896 in the arms field
+AEARCTR-0014374,3*72,216,,Three treatments of 72
+AEARCTR-0015114,Around 1'500 parents,1500,parents,Apostrophe separates thousands in the approximate total
